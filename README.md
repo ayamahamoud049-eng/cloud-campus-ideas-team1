@@ -10,3 +10,6 @@ Students often receive course materials through many different channels such as 
 - Files are organised by course and week for easy searching.
 - Only the latest version of each file is kept visible.
 ## Benefits
+- Easy access to course materials anytime and anywhere.
+- Saves time by keeping all learning resources in one place.
+- Improves communication between students and instructors.
